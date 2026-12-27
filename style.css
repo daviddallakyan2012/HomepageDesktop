@@ -4,6 +4,94 @@
   padding: 0;
 }
 
+/* Responsive design */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .container {
+        width: 90%;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        display: none;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+}
+
+/* Small phones */
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    img {
+        width: 100%;
+    }
+
+}
+
 body {
   min-height: 100vh;
   background: #292929;
